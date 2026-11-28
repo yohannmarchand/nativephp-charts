@@ -1,0 +1,50 @@
+{
+    "name": "yohannmarchand/nativephp-charts",
+    "version": "1.0.0",
+    "description": "Native line, bar and progress ring charts for NativePHP Mobile, drawn with Swift Charts on iOS. Android draws nothing.",
+    "namespace": "NativephpCharts",
+    "platforms": [
+        "android",
+        "ios"
+    ],
+    "components": [
+        {
+            "type": "line_chart",
+            "element": "YohannMarchand\\NativephpCharts\\Elements\\LineChart",
+            "blade": "YohannMarchand\\NativephpCharts\\Components\\LineChart",
+            "android_renderer": "com.yohannmarchand.nativephpcharts.ui.NativephpChartsLineRenderer",
+            "ios_renderer": "NativephpChartsLineRenderer",
+            "self_closing": true
+        },
+        {
+            "type": "bar_chart",
+            "element": "YohannMarchand\\NativephpCharts\\Elements\\BarChart",
+            "blade": "YohannMarchand\\NativephpCharts\\Components\\BarChart",
+            "android_renderer": "com.yohannmarchand.nativephpcharts.ui.NativephpChartsBarRenderer",
+            "ios_renderer": "NativephpChartsBarRenderer",
+            "self_closing": true
+        },
+        {
+            "type": "progress_ring",
+            "element": "YohannMarchand\\NativephpCharts\\Elements\\ProgressRing",
+            "blade": "YohannMarchand\\NativephpCharts\\Components\\ProgressRing",
+            "android_renderer": "com.yohannmarchand.nativephpcharts.ui.NativephpChartsRingRenderer",
+            "ios_renderer": "NativephpChartsRingRenderer",
+            "self_closing": true
+        }
+    ],
+    "android": {
+        "dependencies": {
+            "implementation": []
+        }
+    },
+    "ios": {
+        "min_version": "17.0",
+        "dependencies": {
+            "swift_packages": [],
+            "pods": []
+        }
+    },
+    "service_provider": "YohannMarchand\\NativephpCharts\\NativephpChartsServiceProvider",
+    "license": "MIT"
+}
